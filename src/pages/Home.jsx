@@ -35,7 +35,7 @@ const Home = () => {
             <img className="h-full w-full" src={heroImage} alt="" />
             <div className="absolute top-16 left-8">
               <p className="text-gray-800 mb-4">Biggest Onlne Store</p>
-              <h2 className="text-3xl font-bold">WELCOME TO E-SHOP</h2>
+              <h2 className="text-3xl font-bold">WELCOME TO Cartify</h2>
               <p className="text-xl mt-2.5 font-bold text-gray-950">
                 Millions+ Product
               </p>
